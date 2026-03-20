@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">588091996323</string>
+    <string name="google_api_key" translatable="false">AIzaSyCI49Zp3mwerTb9DXRXrBhPt9OijkIUiCU</string>
+    <string name="google_app_id" translatable="false">1:588091996323:android:e817c645f1297c600e2716</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCI49Zp3mwerTb9DXRXrBhPt9OijkIUiCU</string>
+    <string name="google_storage_bucket" translatable="false">medimind-19f2c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">medimind-19f2c</string>
+</resources>

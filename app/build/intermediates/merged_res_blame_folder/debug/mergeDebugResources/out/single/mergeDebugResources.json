@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_activity_medicine_list.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\activity_medicine_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\drawable_spinner_bg.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\drawable\\spinner_bg.xml"
+    },
+    {
+        "merged": "com.medimind.app-debug-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.medimind.app-main-7:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_activity_add_medicine.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.medimind.app-debug-5:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.medimind.app-main-7:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-debug-5:\\layout_item_medicine.xml.flat",
+        "source": "C:\\Users\\RianH\\.gradle\\daemon\\8.13\\com.medimind.app-main-7:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "com.medimind.app-debug-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.medimind.app-main-7:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

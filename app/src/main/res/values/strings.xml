@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MediMind</string>
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="my_medicines">My Medicines</string>
+    <string name="logout">Logout</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="medicine_added">Medicine added successfully!</string>
+    <string name="medicine_deleted">Medicine deleted.</string>
+    <string name="notification_channel_desc">Daily medicine reminder notifications</string>
+</resources>

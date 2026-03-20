@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "588091996323",
+    "project_id": "medimind-19f2c",
+    "storage_bucket": "medimind-19f2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588091996323:android:e817c645f1297c600e2716",
+        "android_client_info": {
+          "package_name": "com.medimind.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI49Zp3mwerTb9DXRXrBhPt9OijkIUiCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

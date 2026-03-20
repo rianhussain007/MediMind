@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#00ACC1</color>
+    <color name="background">#F0F4F8</color>
+    <color name="card_blue">#E3F2FD</color>
+    <color name="card_green">#E8F5E9</color>
+    <color name="card_yellow">#FFF8E1</color>
+    <color name="error">#E53935</color>
+    <color name="ic_launcher_background">#1565C0</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1E88E5</color>
+    <color name="success">#2E7D32</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_primary">#1A237E</color>
+    <color name="text_secondary">#555555</color>
+    <color name="warning">#F57F17</color>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="app_name">MediMind</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="gcm_defaultSenderId" translatable="false">588091996323</string>
+    <string name="google_api_key" translatable="false">AIzaSyCI49Zp3mwerTb9DXRXrBhPt9OijkIUiCU</string>
+    <string name="google_app_id" translatable="false">1:588091996323:android:e817c645f1297c600e2716</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCI49Zp3mwerTb9DXRXrBhPt9OijkIUiCU</string>
+    <string name="google_storage_bucket" translatable="false">medimind-19f2c.firebasestorage.app</string>
+    <string name="login">Sign In</string>
+    <string name="logout">Logout</string>
+    <string name="medicine_added">Medicine added successfully!</string>
+    <string name="medicine_deleted">Medicine deleted.</string>
+    <string name="my_medicines">My Medicines</string>
+    <string name="notification_channel_desc">Daily medicine reminder notifications</string>
+    <string name="project_id" translatable="false">medimind-19f2c</string>
+    <string name="register">Create Account</string>
+    <string name="save">Save</string>
+    <style name="Theme.MediMind" parent="Theme.MaterialComponents.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/primary_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        
+        <item name="android:statusBarColor">@color/primary_dark</item>
+
+        
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="Theme.MediMind.WithActionBar" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color — deep blue -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#1E88E5</color>
+
+    <!-- Accent -->
+    <color name="accent">#00ACC1</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F0F4F8</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#1A237E</color>
+    <color name="text_secondary">#555555</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <!-- Status colors -->
+    <color name="success">#2E7D32</color>
+    <color name="error">#E53935</color>
+    <color name="warning">#F57F17</color>
+
+    <!-- Card tints -->
+    <color name="card_blue">#E3F2FD</color>
+    <color name="card_green">#E8F5E9</color>
+    <color name="card_yellow">#FFF8E1</color>
+</resources>
